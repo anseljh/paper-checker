@@ -1,6 +1,6 @@
 {
   "description": "Tracks arXiv cs.IR papers in the legal domain that have already been emailed to the user, to avoid duplicate notifications across scheduled runs.",
-  "last_run": "2026-11-30T16:10:00Z",
+  "last_run": "2026-12-07T16:00:00Z",
   "sent_papers": [
     {
       "id": "2608.11030v1",
@@ -321,6 +321,11 @@
       "id": "2611.36774",
       "title": "CLASH: Detecting Contradictions in Multi-Document Policy Corpora with a Two-Stage LLM framework",
       "sent_date": "2026-11-30"
+    },
+    {
+      "id": "2612.01130",
+      "title": "Benchmarking Small Language Models for Legal Retrieval-Augmented Generation: Structural Validity, Citation Compliance, and Inference Efficiency",
+      "sent_date": "2026-12-07"
     }
   ]
 }
