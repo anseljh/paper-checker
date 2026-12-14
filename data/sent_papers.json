@@ -1,6 +1,6 @@
 {
   "description": "Tracks arXiv cs.IR papers in the legal domain that have already been emailed to the user, to avoid duplicate notifications across scheduled runs.",
-  "last_run": "2026-12-07T16:00:00Z",
+  "last_run": "2026-12-14T16:08:00Z",
   "sent_papers": [
     {
       "id": "2608.11030v1",
@@ -326,6 +326,26 @@
       "id": "2612.01130",
       "title": "Benchmarking Small Language Models for Legal Retrieval-Augmented Generation: Structural Validity, Citation Compliance, and Inference Efficiency",
       "sent_date": "2026-12-07"
+    },
+    {
+      "id": "2612.18571",
+      "title": "Design Patent Prior-Art Retrieval Grounded in Examiner Citations",
+      "sent_date": "2026-12-14"
+    },
+    {
+      "id": "2612.15137",
+      "title": "Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice",
+      "sent_date": "2026-12-14"
+    },
+    {
+      "id": "2612.14550",
+      "title": "ALEX: Adaptive Legal RAG via Complexity-Aware Routing and Coherence-Driven Evidence Optimization",
+      "sent_date": "2026-12-14"
+    },
+    {
+      "id": "2612.11751",
+      "title": "Let the Reranker Read the Judgment: Long Query-Focused Evidence and a Query-Adaptive Mixture of Experts for Legal Retrieval",
+      "sent_date": "2026-12-14"
     }
   ]
 }
